@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python_template"
+version = "0.1.0"
+description = "A reusable Python template package."
+authors = [
+    { name = "Kanaris Konstantinos", email = "kanaris@novelcore.eu" },
+]
+readme = {file = "README.txt", content-type = "text/markdown"}
+requires-python = ">=3.10"
+classifiers = [
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "requests",
+    # Add other runtime dependencies here
+]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "isort",
+    "mypy",
+    "flake8",
+    "pytest-cov",
+    "sphinx",
+    "sphinx_rtd_theme",
+    "types-requests",
+    "tox"
+]
+
+[project.scripts]
+cli = "python_template.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/novelcore/python-package-template"
+Issues = "https://github.com/novelcore/python-package-template/issues"
+Repository = "https://github.com/novelcore/python-package-template"
+Documentation = "https://novelcore.github.io/python-package-template"

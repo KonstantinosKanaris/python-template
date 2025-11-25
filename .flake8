@@ -1,0 +1,3 @@
+[flake8]
+exclude =
+    src/python_template/.../file_you_want_to_ignore.py
